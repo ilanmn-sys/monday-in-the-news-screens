@@ -10,7 +10,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
 </style></head>
 <body><div id="a" class="s"></div><div id="b" class="s"></div>
 <script>
-// Updated Dec 17, 2026. Modern browsers get the animated deck; ?lite forces the image loop, ?full forces the deck.
+// Updated Dec 22, 2026. Modern browsers get the animated deck; ?lite forces the image loop, ?full forces the deck.
 var IMGS=["slides/s01.jpg?v=20261222", "slides/s02.jpg?v=20261222", "slides/s03.jpg?v=20261222", "slides/s04.jpg?v=20261222", "slides/s05.jpg?v=20261222", "slides/s06.jpg?v=20261222", "slides/s07.jpg?v=20261222", "slides/s08.jpg?v=20261222", "slides/s09.jpg?v=20261222", "slides/s10.jpg?v=20261222", "slides/s11.jpg?v=20261222", "slides/s12.jpg?v=20261222", "slides/s13.jpg?v=20261222", "slides/s14.jpg?v=20261222", "slides/s15.jpg?v=20261222", "slides/s16.jpg?v=20261222", "slides/s17.jpg?v=20261222", "slides/s18.jpg?v=20261222", "slides/s19.jpg?v=20261222", "slides/s20.jpg?v=20261222"], DUR=12000, q=location.search||'';
 function modern(){
   try{ return !!(window.CSS&&CSS.supports&&CSS.supports('(--a:0)')&&CSS.supports('(inset:0)')); }catch(e){ return false; }
